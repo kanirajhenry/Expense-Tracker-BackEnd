@@ -4,7 +4,22 @@
       "Bash(openspec new:*)",
       "Bash(openspec status:*)",
       "Bash(openspec instructions:*)",
-      "Bash(./mvnw test:*)"
+      "Bash(./mvnw test:*)",
+      "Bash(xargs ls:*)",
+      "Bash(wc -l /Users/kanirajhenry/Desktop/Swift-iOS-Projects/expense-tracker-java/src/main/java/com/kani/expense_tracker/auth/*.java /Users/kanirajhenry/Desktop/Swift-iOS-Projects/expense-tracker-java/src/main/java/com/kani/expense_tracker/common/*.java)",
+      "Bash(wc -l /Users/kanirajhenry/Desktop/Swift-iOS-Projects/expense-tracker-java/src/test/java/com/kani/expense_tracker/auth/*.java)",
+      "Bash(lsof -ti:8080)",
+      "Bash(xargs kill:*)",
+      "Bash(for dir:*)",
+      "Bash(do)",
+      "Bash(echo \"=== $dir ===\")",
+      "Read(//Users/kanirajhenry/Desktop/Swift-iOS-Projects/expense-tracker-java/openspec/changes/add-budget-api/specs/**)",
+      "Bash(done)",
+      "Bash(BASE=/Users/kanirajhenry/Desktop/Swift-iOS-Projects/expense-tracker-java)",
+      "Bash(for capability:*)",
+      "Bash(mkdir -p \"$BASE/openspec/specs/$capability\")",
+      "Bash(cp \"$BASE/openspec/changes/add-budget-api/specs/$capability/spec.md\" \"$BASE/openspec/specs/$capability/spec.md\")",
+      "Bash(echo \"Copied $capability/spec.md\")"
     ]
   }
 }
